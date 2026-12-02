@@ -1,0 +1,10 @@
+Measure,mean
+SSIM (original vs enhanced mask),0.903
+Skeleton overlap: original kept in enhanced (%),96.587
+Skeleton overlap: enhanced supported by original (%),99.804
+Stroke length - original,1517.05
+Stroke length - enhanced,1375.325
+Endpoints - original,34.25
+Endpoints - enhanced,22.25
+Junctions - original,35.8
+Junctions - enhanced,19.9

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+data/raw/full_org/*
+data/raw/full_forg/*
+!data/raw/full_org/.gitkeep
+!data/raw/full_forg/.gitkeep
+results/cache/*
+!results/cache/.gitkeep
+.vscode/

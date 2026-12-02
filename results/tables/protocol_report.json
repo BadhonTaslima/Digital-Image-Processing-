@@ -1,0 +1,18 @@
+{
+  "validation": {
+    "signers": 16,
+    "reference_images": 80,
+    "genuine_queries": 304,
+    "forged_queries": 384
+  },
+  "test": {
+    "signers": 39,
+    "reference_images": 195,
+    "genuine_queries": 741,
+    "forged_queries": 936
+  },
+  "notes": [],
+  "pipeline": "enhanced_otsu",
+  "seed": 42,
+  "n_references_per_signer": 5
+}

@@ -1,0 +1,18 @@
+Distance,Setting,Val threshold,Val EER (%),Test Accuracy (%),Test FAR (%),Test FRR (%),Test EER (%),Test AUC
+euclidean,Shape only,1.0327,31.97,60.35,38.89,40.62,39.48,0.6594
+cosine,Shape only,1.0531,31.77,63.03,38.25,35.36,36.43,0.6773
+euclidean,HOG only,1.1207,19.47,74.24,36.54,12.15,22.06,0.869
+cosine,HOG only,1.0845,17.87,80.62,14.21,25.91,19.02,0.888
+euclidean,Texture only,1.1575,16.56,77.58,23.72,20.78,22.18,0.8606
+cosine,Texture only,1.2392,17.28,80.08,17.84,22.54,19.85,0.8795
+euclidean,Stroke only,1.0805,20.02,73.82,24.25,28.61,26.06,0.8152
+cosine,Stroke only,1.1048,20.35,75.91,18.8,30.77,24.39,0.8361
+euclidean,Shape + HOG,1.1284,19.63,72.27,37.5,15.38,24.7,0.8374
+cosine,Shape + HOG,1.1357,19.76,77.46,22.76,22.27,22.54,0.8623
+euclidean,Shape + Stroke,1.0599,21.07,71.74,25.75,31.44,29.05,0.7821
+cosine,Shape + Stroke,1.1208,21.07,74.84,21.79,29.42,25.35,0.8237
+euclidean,HOG + Stroke,1.1058,18.16,77.34,28.21,15.65,21.95,0.8716
+cosine,HOG + Stroke,1.1175,15.84,80.62,16.88,22.54,19.8,0.8848
+euclidean,Combined (all),1.1256,15.28,76.8,28.95,15.92,21.59,0.8671
+cosine,Combined (all),1.1741,14.23,80.44,19.98,19.03,19.32,0.8907
+ssim,SSIM on signature image,1.0442,26.18,74.9,20.51,30.9,25.04,0.8246

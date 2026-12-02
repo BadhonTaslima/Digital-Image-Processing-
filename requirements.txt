@@ -1,0 +1,10 @@
+numpy
+opencv-python
+pillow
+scikit-image
+scipy
+scikit-learn
+matplotlib
+pandas
+joblib
+streamlit>=1.41
